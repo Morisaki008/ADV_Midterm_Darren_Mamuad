@@ -32,3 +32,4 @@ print("Subjects Enrolled:")
 for i in selected_list:
     print("-", subjects[int(i)-1])
 print("Total Payment: PHP", total)
+print("Thank You !")
